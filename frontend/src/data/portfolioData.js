@@ -154,7 +154,7 @@ export const portfolioData = {
       description:
         'AI-powered document Q&A chatbot with LangChain, FAISS semantic search, Hugging Face embeddings, and Role-Based Access Control (RBAC).',
       techStack: ['Python', 'LangChain', 'FAISS', 'Hugging Face'],
-      githubUrl: 'https://github.com/morlagopichand/rbac-rag-system',
+      githubUrl: 'https://github.com/GOPICHAND728/RBAC-ENABLED-RAG-SYSTEM',
       secondaryLabel: 'Media',
       coverVariant: 'rag',
       mediaItems: [
@@ -171,7 +171,7 @@ export const portfolioData = {
       description:
         'Full-stack web portal for bus pass registration, renewal, application status tracking, and separate student and administrator approval workflows.',
       techStack: ['Python', 'Flask', 'SQLite', 'HTML5', 'CSS3', 'JavaScript'],
-      githubUrl: 'https://github.com/morlagopichand/online-bus-pass-system',
+      githubUrl: 'https://github.com/GOPICHAND728/Online-Bus-Pass-Application-System',
       secondaryLabel: 'Media',
       coverImage: '/assets/buspass/home.jpg',
       mediaItems: [
@@ -228,7 +228,7 @@ export const portfolioData = {
       description:
         'IoT vehicle detection system for blind curves using ultrasonic sensors to detect approaching vehicles and trigger LED, buzzer, and LCD alerts.',
       techStack: ['Arduino Uno', 'Ultrasonic Sensors', 'LCD Displays', 'LEDs', 'Buzzer'],
-      githubUrl: 'https://github.com/morlagopichand/curvsafe-smart-road-safety',
+      githubUrl: 'https://github.com/GOPICHAND728',
       secondaryLabel: 'Media',
       coverImage: '/assets/curvsafe/prototype-team.jpg',
       mediaItems: [
@@ -255,7 +255,7 @@ export const portfolioData = {
       description:
         'Full-stack personal developer portfolio built with React.js and Django, featuring responsive layouts, interactive project media galleries, certificates carousel, and contact API.',
       techStack: ['React.js', 'JavaScript', 'Django', 'CSS3', 'SQLite'],
-      githubUrl: 'https://github.com/morlagopichand/morla-gopichand-portfolio',
+      githubUrl: 'https://github.com/GOPICHAND728/morla-gopichand-portfolio21',
       secondaryLabel: 'Live Demo',
       secondaryUrl: '#home',
       coverVariant: 'portfolio',
@@ -266,8 +266,8 @@ export const portfolioData = {
     subtitle: 'Open to Python Developer, Full-Stack, and AI Engineer roles. Reach out any time.',
     linkedinDisplay: 'linkedin.com/in/morla-gopichand',
     linkedinUrl: 'https://www.linkedin.com/in/morla-gopichand',
-    githubDisplay: 'github.com/morlagopichand',
-    githubUrl: 'https://github.com/morlagopichand',
+    githubDisplay: 'github.com/GOPICHAND728',
+    githubUrl: 'https://github.com/GOPICHAND728',
     email: 'morlagopichand953@gmail.com',
     phone: '+91 63042 53490',
     location: 'Hyderabad, India',
