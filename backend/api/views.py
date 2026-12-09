@@ -22,7 +22,7 @@ def portfolio_summary(request):
             'location': 'Hyderabad, India',
             'email': 'morlagopichand953@gmail.com',
             'phone': '+91 63042 53490',
-            'resumeViewUrl': 'https://drive.google.com/file/d/1_nnmk_OyMu17Y5cffHeeql4s7pbZ_cPG/view?usp=drive_link',
+            'resumeViewUrl': 'https://drive.google.com/file/d/1KlZbEf9ZW0IQ4f3T08Y9t5cRbdFXJWpj/view?usp=drive_link',
             'skills': [
                 'Python',
                 'SQL',

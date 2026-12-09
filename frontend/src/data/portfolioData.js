@@ -8,9 +8,9 @@ const driveCert = (id, title, issuer, driveId, viewUrl) => ({
   thumbnailUrl: `https://drive.google.com/thumbnail?id=${driveId}&sz=w800`,
 });
 
-export const RESUME_DRIVE_ID = '1_nnmk_OyMu17Y5cffHeeql4s7pbZ_cPG';
+export const RESUME_DRIVE_ID = '1KlZbEf9ZW0IQ4f3T08Y9t5cRbdFXJWpj';
 export const RESUME_VIEW_URL =
-  'https://drive.google.com/file/d/1_nnmk_OyMu17Y5cffHeeql4s7pbZ_cPG/view?usp=drive_link';
+  'https://drive.google.com/file/d/1KlZbEf9ZW0IQ4f3T08Y9t5cRbdFXJWpj/view?usp=drive_link';
 export const RESUME_DOWNLOAD_URL = `https://drive.google.com/uc?export=download&id=${RESUME_DRIVE_ID}`;
 
 export const portfolioData = {
@@ -257,7 +257,7 @@ export const portfolioData = {
       techStack: ['React.js', 'JavaScript', 'Django', 'CSS3', 'SQLite'],
       githubUrl: 'https://github.com/GOPICHAND728/morla-gopichand-portfolio21',
       secondaryLabel: 'Live Demo',
-      secondaryUrl: '#home',
+      secondaryUrl: 'https://agent-6b18e284fb6f2f0--morla-gopichand-portfolio.netlify.app/',
       coverVariant: 'portfolio',
     },
   ],
